@@ -10,11 +10,11 @@ go by jk/Shurender
 
 AI Developer
 
-Into Pythonz🐍, one script at a time they said (I'm they).
+Into Pythonz🐍, one script at a time they say (I'm they).
 
-always tryna build, break, and fix things because thats all I can do
+always tryna build, break, and fix things cause thats all I can do
 
-Passionate about everything TBF.
+Passionate for everything TBF.
 
 Sometimes on Problem-solving Conundrome on [LeetCode](https://leetcode.com/u/sjkcode/)
 
