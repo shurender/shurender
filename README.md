@@ -8,7 +8,7 @@ ABOUT ME || [LINKEDIN](https://www.linkedin.com/in/shurender-bahadur-boda-929684
 
 go by jk/Shurender
 
-AI Developer
+AI Developer/Full Stack Developer
 
 Into Pythonz🐍, one script at a time they say (I'm they).
 
